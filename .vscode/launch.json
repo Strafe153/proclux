@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Proclux}",
+            "name": "Debug Proclux",
+            "target": "Proclux",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Proclux"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Proclux}",
+            "name": "Release Proclux",
+            "target": "Proclux",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Proclux"
+        }
+    ]
+}
